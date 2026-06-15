@@ -1,8 +1,0 @@
-com.ilyes.monnaie.app-pngs-0 /Users/yani/Downloads/MonnaieTransactionsAndroid V5/app/build/generated/res/pngs/debug
-com.ilyes.monnaie.app-resValues-1 /Users/yani/Downloads/MonnaieTransactionsAndroid V5/app/build/generated/res/resValues/debug
-com.ilyes.monnaie.app-updated_navigation_xml-2 /Users/yani/Downloads/MonnaieTransactionsAndroid V5/app/build/generated/updated_navigation_xml/debug
-com.ilyes.monnaie.app-packageDebugResources-3 /Users/yani/Downloads/MonnaieTransactionsAndroid V5/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
-com.ilyes.monnaie.app-packageDebugResources-4 /Users/yani/Downloads/MonnaieTransactionsAndroid V5/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
-com.ilyes.monnaie.app-debug-5 /Users/yani/Downloads/MonnaieTransactionsAndroid V5/app/build/intermediates/merged_res/debug/mergeDebugResources
-com.ilyes.monnaie.app-debug-6 /Users/yani/Downloads/MonnaieTransactionsAndroid V5/app/src/debug/res
-com.ilyes.monnaie.app-main-7 /Users/yani/Downloads/MonnaieTransactionsAndroid V5/app/src/main/res

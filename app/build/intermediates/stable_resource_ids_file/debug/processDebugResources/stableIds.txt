@@ -1,6 +1,0 @@
-com.ilyes.monnaie:xml/data_extraction_rules = 0x7f050001
-com.ilyes.monnaie:style/AppTheme = 0x7f040000
-com.ilyes.monnaie:xml/backup_rules = 0x7f050000
-com.ilyes.monnaie:drawable/ic_launcher_foreground = 0x7f010000
-com.ilyes.monnaie:string/app_name = 0x7f030000
-com.ilyes.monnaie:mipmap/ic_launcher = 0x7f020000
